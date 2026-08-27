@@ -1,0 +1,6 @@
+{
+  "name": "Dakota Plains Realty",
+  "description": "Modern, high-performance real estate brokerage platform for Dakota Plains Realty serving North Dakota, South Dakota, and Minnesota.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
